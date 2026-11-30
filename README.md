@@ -189,13 +189,16 @@ I'm exploring open-source development and learning how real-world software proje
 
 ---
 
+
 ## `06` — CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=likhithkg-guru&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Activity Graph"/>
+<img src="https://ghchart.rshah.org/818CF8/likhithkg-guru" alt="Likhith's GitHub Contribution Graph" width="100%"/>
 
 </div>
+
+
 
 ---
 
