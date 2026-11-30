@@ -190,13 +190,15 @@ I'm exploring open-source development and learning how real-world software proje
 ---
 
 
+
 ## `06` — CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/818CF8/likhithkg-guru" alt="Likhith's GitHub Contribution Graph" width="100%"/>
+<img src="https://ghchart.rshah.org/likhithkg-guru" alt="GitHub Contribution Graph" width="100%"/>
 
 </div>
+
 
 
 
