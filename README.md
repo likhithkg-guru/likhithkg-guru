@@ -1,8 +1,8 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=LIKHiTH%20K%20G&fontSize=55&color=0:0F172A,50:312E81,100:6366F1&fontColor=FFFFFF&stroke=818CF8&strokeWidth=1&animation=fadeIn&fontAlignY=48&desc=AI%20%2F%20ML%20%7C%20PYTHON%20%7C%20OPEN%20SOURCE&descSize=16&descAlignY=68" width="100%" alt="Likhith K G Portfolio"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=LIKHiTH%20K%20G&fontSize=55&color=0:0F172A,50:312E81,100:6366F1&fontColor=FFFFFF&stroke=818CF8&strokeWidth=1&animation=fadeIn&fontAlignY=48&desc=AI%20%2F%20ML%20%7C%20PYTHON%20%7C%20OPEN%20SOURCE&descSize=16&descAlignY=68" width="100%" alt="Portfolio Banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems;Exploring+AI+%26+Machine+Learning;Contributing+to+Open+Source;Learning+by+Building+%26+Solving" alt="Typing introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems;Exploring+AI+%26+Machine+Learning;Contributing+to+Open+Source;Learning+by+Building+%26+Solving" alt="Typing Introduction"/>
 
 <p>
 <a href="https://github.com/likhithkg-guru">
@@ -69,14 +69,14 @@ me = Likhith()
 
 ### Programming Languages
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,java,c,js" />
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,c,js"/>
 </p>
 
 ### Development Tools
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,html,css" />
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,html,css"/>
 </p>
 
 ### AI / ML & Data Science
@@ -189,22 +189,7 @@ I'm exploring open-source development and learning how real-world software proje
 
 ---
 
-
-
-## `06` — CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/likhithkg-guru" alt="GitHub Contribution Graph" width="100%"/>
-
-</div>
-
-
-
-
----
-
-## `07` — CURRENTLY WORKING ON
+## `06` — CURRENTLY WORKING ON
 
 - 🔭 Exploring open-source contributions.
 - 🤖 Learning advanced machine learning concepts.
@@ -214,7 +199,7 @@ I'm exploring open-source development and learning how real-world software proje
 
 ---
 
-## `08` — CONNECT WITH ME
+## `07` — CONNECT WITH ME
 
 <div align="center">
 
@@ -234,6 +219,6 @@ I'm exploring open-source development and learning how real-world software proje
 
 *Thanks for visiting my profile!*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,100:0F172A&height=120&section=footer" width="100%" alt="Footer banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,100:0F172A&height=120&section=footer" width="100%" alt="Footer Banner"/>
 
 </div>
