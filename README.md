@@ -1,13 +1,16 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=LIKHiTH%20K%20G&fontSize=55&color=0:0F172A,50:312E81,100:6366F1&fontColor=FFFFFF&stroke=818CF8&strokeWidth=1&animation=fadeIn&fontAlignY=48&desc=AI%20%2F%20ML%20%7C%20PYTHON%20%7C%20OPEN%20SOURCE&descSize=16&descAlignY=68" width="100%" alt="Portfolio Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=LIKHiTH%20K%20G&fontSize=55&color=0:0F172A,50:312E81,100:6366F1&fontColor=FFFFFF&stroke=818CF8&strokeWidth=1&animation=fadeIn&fontAlignY=48&desc=AI%20%2F%20ML%20%7C%20PYTHON%20%7C%20OPEN%20SOURCE&descSize=16&descAlignY=68" width="100%" alt="Likhith K G Portfolio"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems;Exploring+AI+%26+Machine+Learning;Contributing+to+Open+Source;Learning+by+Building+%26+Solving" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems;Exploring+AI+%26+Machine+Learning;Contributing+to+Open+Source;Learning+by+Building+%26+Solving" alt="Typing introduction"/>
 
 <p>
-<a href="https://github.com/likhithkg-guru"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/></a>
-<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/></a>
-<a href="https://leetcode.com/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+<a href="https://github.com/likhithkg-guru">
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
 </p>
 
 ### Computer Science Student | AI/ML Developer | Open-Source Contributor
@@ -66,14 +69,14 @@ me = Likhith()
 
 ### Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,c,js"/>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,java,c,js" />
 </p>
 
 ### Development Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,html,css"/>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,html,css" />
 </p>
 
 ### AI / ML & Data Science
@@ -101,11 +104,13 @@ me = Likhith()
 Machine learning-based credit default risk prediction with interpretable outputs using SHAP and LIME.
 
 **Technologies:**
+
 Python · Decision Tree · Random Forest · XGBoost · SHAP · LIME · Streamlit
 
 <a href="https://github.com/likhithkg-guru/Explainable-credit-default-prediction">View Repository →</a>
 
 </td>
+
 <td width="50%" valign="top">
 
 <h3>📊 ArviZ Plots</h3>
@@ -113,6 +118,7 @@ Python · Decision Tree · Random Forest · XGBoost · SHAP · LIME · Streamlit
 Open-source contribution work in the ArviZ visualization ecosystem, focusing on documentation, examples and testing.
 
 **Technologies:**
+
 Python · Git · Pytest · Documentation
 
 <a href="https://github.com/likhithkg-guru/arviz-plots">View Fork →</a>
@@ -128,18 +134,21 @@ Python · Git · Pytest · Documentation
 Automation workflow for monitoring linked model implementation PRs and managing Results CI reruns based on merge status.
 
 **Technologies:**
+
 Python · GitHub Actions · GitHub API · Pytest
 
-<a href="https://github.com/likhithkg-guru/results">View Repository →</a>
+<a href="https://github.com/likhithkg-guru?tab=repositories">Explore Repositories →</a>
 
 </td>
+
 <td width="50%" valign="top">
 
 <h3>💊 Medicine Safety System</h3>
 
-A medicine safety-focused application exploring medicine identification through packet/strip images, expiry information and useful medicine details.
+A medicine safety-focused application exploring medicine identification through packet and strip images, expiry information and useful medicine details.
 
 **Technologies:**
+
 Python · OCR · Tesseract · MySQL
 
 *Independent project developed by me.*
@@ -168,9 +177,9 @@ I'm exploring open-source development and learning how real-world software proje
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=likhithkg-guru&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8&icon_color=818CF8&text_color=C9D1D9" alt="GitHub Stats"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=likhithkg-guru&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8&icon_color=818CF8&text_color=C9D1D9" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=likhithkg-guru&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8&text_color=C9D1D9" alt="Top Languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=likhithkg-guru&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8&text_color=C9D1D9" alt="Most Used Languages"/>
 
 <br/>
 
@@ -184,7 +193,7 @@ I'm exploring open-source development and learning how real-world software proje
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=likhithkg-guru&bg_color=0D1117&color=818CF8&line=6366F1&point=C4B5FD&area=true&hide_border=true" width="100%" alt="Contribution Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=likhithkg-guru&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Activity Graph"/>
 
 </div>
 
@@ -220,6 +229,6 @@ I'm exploring open-source development and learning how real-world software proje
 
 *Thanks for visiting my profile!*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,100:0F172A&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,100:0F172A&height=120&section=footer" width="100%" alt="Footer banner"/>
 
 </div>
