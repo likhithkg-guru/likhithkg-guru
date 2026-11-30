@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=LIKHiTH%20K%20G&fontSize=55&color=0:0F172A,50:312E81,100:6366F1&fontColor=FFFFFF&stroke=818CF8&strokeWidth=1&animation=fadeIn&fontAlignY=48&desc=AI%20%2F%20ML%20%7C%20PYTHON%20%7C%20OPEN%20SOURCE&descSize=16&descAlignY=68" width="100%" alt="Portfolio Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=LIKHITH%20K%20G&fontSize=55&color=0:0F172A,50:312E81,100:6366F1&fontColor=FFFFFF&stroke=818CF8&strokeWidth=1&animation=fadeIn&fontAlignY=48&desc=AI%20%2F%20ML%20%7C%20PYTHON%20%7C%20OPEN%20SOURCE&descSize=16&descAlignY=68" width="100%" alt="Portfolio Banner"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems;Exploring+AI+%26+Machine+Learning;Contributing+to+Open+Source;Learning+by+Building+%26+Solving" alt="Typing Introduction"/>
 
