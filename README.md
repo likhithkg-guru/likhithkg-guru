@@ -173,31 +173,26 @@ I'm exploring open-source development and learning how real-world software proje
 
 ---
 
-## `05` — GITHUB STATISTICS
 
-<div align="center">
+## 05 — GITHUB STATISTICS
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=likhithkg-guru&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8&icon_color=818CF8&text_color=C9D1D9" alt="GitHub Statistics"/>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=likhithkg-guru&show_icons=true&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=C9D1D9&icon_color=39D353" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=likhithkg-guru&layout=compact&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=C9D1D9" />
+</p>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=likhithkg-guru&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8&text_color=C9D1D9" alt="Most Used Languages"/>
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=likhithkg-guru&theme=tokyonight&hide_border=true&background=0D1117&ring=818CF8&fire=818CF8&currStreakLabel=818CF8" alt="GitHub Streak"/>
-
-</div>
+<p align="center">
+  <img width="60%" src="https://streak-stats.demolab.com/?user=likhithkg-guru&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353&sideLabels=39D353&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=30363D" />
+</p>
 
 ---
 
-## `06` — CURRENTLY WORKING ON
+## 06 — CONTRIBUTION ACTIVITY
 
-- 🔭 Exploring open-source contributions.
-- 🤖 Learning advanced machine learning concepts.
-- ⚙️ Improving GitHub Actions and CI automation workflows.
-- 🧠 Strengthening Data Structures and Algorithms.
-- 🚀 Building practical software applications.
+<p align="center">
+  <img src="https://ghchart.rshah.org/39D353/likhithkg-guru" alt="GitHub Contribution Graph" width="100%" />
+</p>
 
----
 
 ## `07` — CONNECT WITH ME
 
